@@ -1,0 +1,5 @@
+# Host half: the loopback lens and frozen-backdrop routes the palette paints from.
+# Browser half: the `dsh.client` declaration in package.json loads ./client.js.
+- insert:
+    - id: dsh-palette
+      name: 'dsh-plugin-palette'

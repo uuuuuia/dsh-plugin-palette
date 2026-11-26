@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Palette",
+    "description": "A colour palette that stays above every panel and session: an SV square, a hue strip, RGB / HSV / HSL tracks and a HEX field, screen picking with a live magnifier or a frozen full-screen backdrop, recent colours and multi-page colour sets, plus a one-click swap that paints the palette with the current colour. Picking reads the screen through loopback-only Host routes; nothing reaches a model request."
+  }
+}

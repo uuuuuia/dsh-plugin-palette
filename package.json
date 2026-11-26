@@ -1,0 +1,47 @@
+{
+  "name": "dsh-plugin-palette",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A frame-wide colour palette for the DeepSeek Harness Web GUI: SV square, hue strip, RGB / HSV / HSL tracks, HEX field, screen picking with a magnifier and a frozen backdrop, recent colours and multi-page colour sets.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "palette",
+    "color-picker",
+    "eyedropper"
+  ],
+  "license": "MIT",
+  "author": "Yuia",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuia/dsh-plugin-palette.git"
+  },
+  "homepage": "https://github.com/yuia/dsh-plugin-palette#readme",
+  "bugs": {
+    "url": "https://github.com/yuia/dsh-plugin-palette/issues"
+  }
+}
