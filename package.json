@@ -38,10 +38,10 @@
   "author": "Yuia",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yuia/dsh-plugin-palette.git"
+    "url": "git+https://github.com/uuuuuia/dsh-plugin-palette.git"
   },
-  "homepage": "https://github.com/yuia/dsh-plugin-palette#readme",
+  "homepage": "https://github.com/uuuuuia/dsh-plugin-palette#readme",
   "bugs": {
-    "url": "https://github.com/yuia/dsh-plugin-palette/issues"
+    "url": "https://github.com/uuuuuia/dsh-plugin-palette/issues"
   }
 }

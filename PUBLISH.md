@@ -2,7 +2,7 @@
 
 ## 发布前
 
-1. **名称**：`@local/palette` 只是本地 scope，不能发布。校验过的可用名：
+1. **名称**：`dsh-plugin-palette` 只是本地 scope，不能发布。校验过的可用名：
    - `dsh-plugin-palette`（空闲）
    - `dsh-color-palette`（空闲）
    - `dsh-palette` **已被占用**（npm 上已有 0.2.2），不要用。
@@ -33,7 +33,7 @@ npm publish --access public
 ## 发布后
 
 - 本地验证用的是 **目录链接**（profile 的 `package.json` 里是 `link:`）。如果想让本地 profile 也走 npm 版本：
-  1. `plugin_manager` `remove_bundle` 目标 `@local/palette`；
+  1. `plugin_manager` `remove_bundle` 目标 `dsh-plugin-palette`；
   2. `plugin_manager` `install_bundle` 目标 `@你的名字/palette@1.0.0`；
   3. 重启 DSH。
 - 别人安装：Plugins → Add plugin 选目录，或 `install_bundle` 传 npm spec。
