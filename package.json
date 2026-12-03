@@ -43,5 +43,8 @@
   "homepage": "https://github.com/uuuuuia/dsh-plugin-palette#readme",
   "bugs": {
     "url": "https://github.com/uuuuuia/dsh-plugin-palette/issues"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs"
   }
 }
