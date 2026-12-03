@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-palette",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "A frame-wide colour palette for the DeepSeek Harness Web GUI: SV square, hue strip, RGB / HSV / HSL tracks, HEX field, screen picking with a magnifier and a frozen backdrop, recent colours and multi-page colour sets.",
   "exports": {
