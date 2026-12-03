@@ -17,8 +17,11 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-          registry-url: https://registry.npmjs.org
+          node-version: 24
+
+      # Trusted publishing needs npm >= 11.5.1; no NPM_TOKEN is used at all.
+      - name: Upgrade npm
+        run: npm install -g npm@^11.5.1
 
       - name: Consistency check
         run: |
@@ -26,7 +29,5 @@ jobs:
           node --check client.js
           node scripts/check.mjs
 
-      - name: Publish to npm
+      - name: Publish to npm (OIDC trusted publishing)
         run: npm publish --access public --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
